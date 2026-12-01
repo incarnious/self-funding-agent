@@ -1896,6 +1896,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: 45db-decibel-audit-cheap-anc-headphones"
+    },
+    {
+      "ts": "2026-12-01T05:38:24.670836+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: 15-bar-extraction-thermal-audit-149-espresso-maker"
     }
   ]
 }
