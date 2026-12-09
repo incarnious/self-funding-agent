@@ -1998,6 +1998,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: acoustic-engineers-test-anc-headphones-jet-engine-noise"
+    },
+    {
+      "ts": "2026-12-09T20:00:13.052015+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: baristas-blind-taste-test-139-espresso-machine"
     }
   ]
 }
