@@ -1992,6 +1992,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: celebrity-stylists-test-179-multi-styler-airwrap-alternative"
+    },
+    {
+      "ts": "2026-12-09T03:27:10.910340+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: acoustic-engineers-test-anc-headphones-jet-engine-noise"
     }
   ]
 }
