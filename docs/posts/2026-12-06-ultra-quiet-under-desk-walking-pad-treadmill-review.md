@@ -4,6 +4,7 @@ title: "I Tracked My Steps During 8 Hours of Zoom Calls: How This $189 Ultra-Qui
 description: "I Tracked My Steps During 8 Hours of Zoom Calls: How This $189 Ultra-Quiet Under-Desk Walking Pad Snuck 12,000 Steps Into My Workday You don't need a..."
 date: 2026-12-06
 tags: ["fitness gear", "under desk treadmill", "walking pad", "work from home", "desk workout"]
+image: assets/images/2026-12-06-ultra-quiet-under-desk-walking-pad-treadmill-review.jpg
 ---
 
 # I Tracked My Steps During 8 Hours of Zoom Calls: How This $189 Ultra-Quiet Under-Desk Walking Pad Snuck 12,000 Steps Into My Workday
