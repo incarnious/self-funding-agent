@@ -2082,6 +2082,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: best-budget-automatic-espresso-machine-crema-test"
+    },
+    {
+      "ts": "2026-12-17T20:06:14.305282+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: master-locksmiths-pick-tested-7-keyless-biometric-smart-locks"
     }
   ]
 }
