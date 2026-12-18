@@ -4,6 +4,7 @@ title: "The Gate-Agent Audit: Why Frequent Flyers Are Ditching $1,000 Rimowa Lug
 description: "The Gate-Agent Audit: Why Frequent Flyers Are Ditching $1,000 Rimowa Luggage for This Indestructible $180 Zipperless Carry-On You won't believe that a..."
 date: 2026-11-25
 tags: ["Travel Gear", "Carry-On Luggage", "Travel Hacks", "Baggage Fees", "Product Review"]
+image: assets/images/2026-11-25-gate-agent-audit-zipperless-carry-on-luggage.jpg
 ---
 
 # The Gate-Agent Audit: Why Frequent Flyers Are Ditching $1,000 Rimowa Luggage for This Indestructible $180 Zipperless Carry-On

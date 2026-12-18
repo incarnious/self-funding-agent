@@ -4,6 +4,7 @@ title: "The 'Invisible' Under-Desk Walking Pad Hack Burning 500 Calories Daily D
 description: "The 'Invisible' Under-Desk Walking Pad Hack Burning 500 Calories Daily During Zoom Calls Staying active while working from home used to require a..."
 date: 2026-12-18
 tags: ["Fitness Gadgets", "Work From Home", "Motorized Treadmills", "Weight Loss Hacks", "Office Wellness"]
+image: assets/images/2026-12-18-invisible-under-desk-walking-pad-wfh-fitness-hack.jpg
 ---
 
 # The 'Invisible' Under-Desk Walking Pad Hack Burning 500 Calories Daily During Zoom Calls
