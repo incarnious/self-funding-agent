@@ -2124,6 +2124,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: trichologist-tested-air-multi-styler-dyson-alternative"
+    },
+    {
+      "ts": "2026-12-19T16:41:20.205453+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: earc-detachable-dolby-atmos-soundbar-hack"
     }
   ]
 }
