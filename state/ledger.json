@@ -2238,6 +2238,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: grid-engineers-surge-tested-solar-generators"
+    },
+    {
+      "ts": "2026-12-25T01:19:18.288908+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: indoor-air-quality-lab-tested-smart-hepa-purifiers"
     }
   ]
 }
