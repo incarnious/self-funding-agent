@@ -2298,6 +2298,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: why-audiophiles-swap-300-earbuds-for-49-hybrid-anc-pair"
+    },
+    {
+      "ts": "2026-12-28T00:50:06.403004+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: bestsmartwatches2026"
     }
   ]
 }
