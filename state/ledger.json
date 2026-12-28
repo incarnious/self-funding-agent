@@ -2310,6 +2310,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: physical-therapists-test-ergonomic-mesh-desk-chairs"
+    },
+    {
+      "ts": "2026-12-28T22:12:51.766792+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: culinary-instructors-thermal-imaged-dual-zone-air-fryer"
     }
   ]
 }
