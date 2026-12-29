@@ -2328,6 +2328,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: flight-attendants-stress-tested-hardshell-carry-on-luggage"
+    },
+    {
+      "ts": "2026-12-29T22:01:50.846013+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: trichologists-infrared-test-air-multi-styler-dyson-dupe"
     }
   ]
 }
