@@ -2358,6 +2358,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: police-officers-tested-no-subscription-smart-doorbell"
+    },
+    {
+      "ts": "2026-12-31T10:20:02.302763+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: locksmiths-stress-test-biometric-smart-door-locks"
     }
   ]
 }
