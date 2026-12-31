@@ -2364,6 +2364,12 @@
       "kind": "cost",
       "amount": -0.0,
       "note": "cycle: locksmiths-stress-test-biometric-smart-door-locks"
+    },
+    {
+      "ts": "2026-12-31T19:37:08.593853+00:00",
+      "kind": "cost",
+      "amount": -0.0,
+      "note": "cycle: audiologists-frequency-tested-anc-earbuds-under-60"
     }
   ]
 }
