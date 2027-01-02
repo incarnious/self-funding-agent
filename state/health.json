@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T19:30:34.960157+00:00",
+  "ts": "2027-01-02T02:02:02.418922+00:00",
   "healthy": true,
   "checks": {
     "llm": {
@@ -20,7 +20,7 @@
     "site": {
       "docs_exists": true,
       "index_exists": true,
-      "posts": 348,
+      "posts": 349,
       "ok": true
     },
     "incidents_24h": {}
